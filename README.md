@@ -44,6 +44,8 @@ python
 spark.sql("CREATE DATABASE IF NOT EXISTS bronze")
 spark.sql("CREATE DATABASE IF NOT EXISTS silver")
 spark.sql("CREATE DATABASE IF NOT EXISTS gold")
+![alt text](image-5.png)
+
 
 Step 2 — Load Raw Data to Bronze
 Notebook: 02_load_bronze_data
